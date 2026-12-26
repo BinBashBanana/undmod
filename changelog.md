@@ -1,5 +1,9 @@
 # Changelog
 
+## v3.1.5
+
+- Update to Geode 6.2.0 (fixes a crash on Android)
+
 ## v3.1.4
 
 - Remember "Sort levels by ID" value

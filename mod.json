@@ -1,12 +1,12 @@
 {
-	"geode": "6.0.0",
+	"geode": "6.2.0",
 	"gd": {
 		"win": "2.2091",
 		"android": "2.2091",
 		"mac": "2.2091",
 		"ios": "2.2091"
 	},
-	"version": "v3.1.4",
+	"version": "v3.1.5",
 	"id": "olyb.horn",
 	"name": "Underrated Non-Demons",
 	"developers": ["acaruso", "OlyB"],
